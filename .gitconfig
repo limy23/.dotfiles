@@ -1,0 +1,7 @@
+[user]
+	name = Limber Rodriguez
+	email = limy@truegrade.net
+[init]
+	defaultBranch = main
+[core]
+	editor = cursor --wait
